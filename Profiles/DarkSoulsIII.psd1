@@ -1,0 +1,16 @@
+﻿@{
+    Id = 'dark-souls-iii'
+    Name = 'Dark Souls III'
+    Executable = 'DarkSoulsIII.exe'
+    ProcessName = 'DarkSoulsIII'
+    SteamAppId = '374320'
+    InstallFolder = 'DARK SOULS III'
+    SaveFolderName = 'DarkSoulsIII'
+    SaveRelativePath = 'AppData\Roaming\DarkSoulsIII'
+    SaveFilePattern = '^.+\.sl2$'
+    SeedPattern = '^(?:randomizer/|apconfig\.json$|me3-config\.me3$)'
+    ModMarker = 'ds3_archipelago.dll'
+    LaunchFile = 'launch-ds3.bat'
+    SetupGuide = 'https://nex-3.com/ds3/setup/'
+    Releases = 'https://github.com/fswap/from-software-archipelago-clients/releases'
+}

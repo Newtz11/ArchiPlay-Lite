@@ -1,0 +1,16 @@
+﻿@{
+    Id = 'elden-ring'
+    Name = 'Elden Ring'
+    Executable = 'eldenring.exe'
+    ProcessName = 'eldenring'
+    SteamAppId = '1245620'
+    InstallFolder = 'ELDEN RING'
+    SaveFolderName = 'EldenRing'
+    SaveRelativePath = 'AppData\Roaming\EldenRing'
+    SaveFilePattern = '^ap-.+\.sl2$'
+    SeedPattern = '^(?:randomizer/|randomizer-launcher\.me3$)'
+    ModMarker = 'randomizer\EldenRingArchipelagoRandomizer.exe'
+    LaunchFile = 'randomizer\EldenRingArchipelagoRandomizer.exe'
+    SetupGuide = 'https://archipelago.skillysue.nl/tutorial/EldenRing/en_setup_guide'
+    Releases = 'https://github.com/thefifthmatt/SoulsRandomizers/releases'
+}
